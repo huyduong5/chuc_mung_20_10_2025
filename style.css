@@ -143,13 +143,13 @@ body::before {
 }
 
 .greeting-card {
-    background: rgba(255, 255, 255, 0.92);
-    border-radius: 30px;
-    padding: 55px 70px;
-    box-shadow: 0 15px 50px rgba(255, 182, 193, 0.25);
-    margin-bottom: 45px;
-    animation: fadeIn 1.2s ease-out, float-card 6s ease-in-out infinite;
-    max-width: 650px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 25px;
+    padding: 50px 60px;
+    box-shadow: 0 10px 40px rgba(255, 182, 193, 0.3);
+    margin-bottom: 40px;
+    animation: fadeIn 1s ease-out, float-card 6s ease-in-out infinite;
+    max-width: 600px;
     border: 3px solid rgba(255, 192, 203, 0.2);
     position: relative;
     overflow: hidden;
@@ -201,9 +201,9 @@ h1 {
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
-    font-size: 48px;
+    font-size: 42px;
     margin-bottom: 25px;
-    text-shadow: 2px 2px 4px rgba(255, 182, 193, 0.15);
+    text-shadow: 2px 2px 4px rgba(255, 182, 193, 0.2);
     animation: gentle-pulse 3s ease-in-out infinite;
     position: relative;
     z-index: 1;
@@ -240,7 +240,7 @@ h1::after {
 
 .envelope-wrapper {
     position: relative;
-    perspective: 1200px;
+    perspective: 1000px;
     animation: fadeIn 1.5s ease-out;
     animation-delay: 0.3s;
     animation-fill-mode: backwards;
@@ -248,21 +248,21 @@ h1::after {
 
 #envelope {
     position: relative;
-    height: 200px;
-    width: 320px;
-    border-bottom-left-radius: 8px;
-    border-bottom-right-radius: 8px;
+    height: 180px;
+    width: 280px;
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
     margin: 0 auto;
     background: linear-gradient(135deg, #ffb3d9 0%, #ffc7e4 100%);
-    box-shadow: 0 10px 35px rgba(255, 182, 193, 0.35);
-    transition: all 0.4s ease;
+    box-shadow: 0 8px 30px rgba(255, 182, 193, 0.35);
+    transition: transform 0.3s ease;
     border: 2px solid rgba(255, 255, 255, 0.6);
 }
 
 #envelope:hover {
     cursor: pointer;
-    transform: translateY(-8px);
-    box-shadow: 0 15px 45px rgba(255, 182, 193, 0.5);
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(255, 182, 193, 0.5);
 }
 
 .front {
@@ -273,20 +273,20 @@ h1::after {
 }
 
 .flap {
-    border-top: 110px solid #ffb3d9;
-    border-left: 160px solid transparent;
-    border-right: 160px solid transparent;
-    border-bottom: 90px solid transparent;
+    border-top: 98px solid #ffb3d9;
+    border-left: 140px solid transparent;
+    border-right: 140px solid transparent;
+    border-bottom: 82px solid transparent;
     transform-origin: top;
 }
 
 .pocket {
-    border-left: 160px solid #ffc7e4;
-    border-right: 160px solid #ffc7e4;
-    border-bottom: 100px solid #ffd9ed;
-    border-top: 100px solid transparent;
-    border-bottom-left-radius: 8px;
-    border-bottom-right-radius: 8px;
+    border-left: 140px solid #ffc7e4;
+    border-right: 140px solid #ffc7e4;
+    border-bottom: 90px solid #ffd9ed;
+    border-top: 90px solid transparent;
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
 }
 
 .letter {
@@ -337,31 +337,31 @@ h1::after {
 
 .open .flap {
     transform: rotateX(180deg);
-    transition: transform 0.5s ease, z-index 0.7s;
+    transition: transform 0.4s ease, z-index 0.6s;
     z-index: 1;
 }
 
 .close .flap {
     transform: rotateX(0deg);
-    transition: transform 0.5s 0.7s ease, z-index 1s;
+    transition: transform 0.4s 0.6s ease, z-index 1s;
     z-index: 5;
 }
 
 .open .letter {
-    transform: translateY(-140px);
-    transition: transform 0.5s 0.7s ease, z-index 0.7s;
+    transform: translateY(-120px);
+    transition: transform 0.4s 0.6s ease, z-index 0.6s;
     z-index: 2;
 }
 
 .close .letter {
     transform: translateY(0);
-    transition: transform 0.5s ease, z-index 1s;
+    transition: transform 0.4s ease, z-index 1s;
     z-index: 1;
 }
 
 .hearts {
     position: absolute;
-    top: 100px;
+    top: 90px;
     left: 0;
     right: 0;
     z-index: 2;
@@ -450,50 +450,91 @@ h1::after {
 
 .reset {
     text-align: center;
-    margin-top: 45px;
+    margin-top: 40px;
 }
 
 .reset button {
-    font-weight: 600;
+    font-weight: 700;
     transition: all 0.3s ease;
     background: linear-gradient(135deg, #ffc7e4 0%, #ffb3d9 100%);
-    border: 2px solid rgba(255, 255, 255, 0.5);
-    border-radius: 30px;
-    color: #fff;
+    border: none;
+    border-radius: 25px;
+    color: white;
     font-size: 16px;
     text-transform: uppercase;
     margin: 10px;
-    padding: 14px 35px;
+    padding: 12px 30px;
     text-decoration: none;
-    min-width: 140px;
+    min-width: 130px;
     outline: none;
-    box-shadow: 0 5px 20px rgba(255, 182, 193, 0.3);
+    box-shadow: 0 4px 15px rgba(255, 182, 193, 0.3);
     cursor: pointer;
     letter-spacing: 0.5px;
 }
 
 .reset button:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 30px rgba(255, 182, 193, 0.5);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(255, 182, 193, 0.5);
     background: linear-gradient(135deg, #ffb3d9 0%, #ff9ec7 100%);
-    border-color: rgba(255, 255, 255, 0.8);
 }
 
 .reset button:active {
-    transform: translateY(-2px);
+    transform: translateY(-1px);
 }
 
 @media (max-width: 768px) {
     .greeting-card {
-        padding: 40px 45px;
+        padding: 30px 40px;
+        max-width: 90%;
     }
     
     h1 {
-        font-size: 38px;
+        font-size: 32px;
+    }
+
+    h1::after {
+        right: -30px;
+        font-size: 20px;
     }
     
     #envelope {
-        width: 280px;
-        height: 180px;
+        width: 260px;
+        height: 170px;
+    }
+
+    .flap {
+        border-top: 92px solid #ffb3d9;
+        border-left: 130px solid transparent;
+        border-right: 130px solid transparent;
+    }
+
+    .pocket {
+        border-left: 130px solid #ffc7e4;
+        border-right: 130px solid #ffc7e4;
+        border-bottom: 85px solid #ffd9ed;
+        border-top: 85px solid transparent;
+    }
+
+    .words {
+        left: 8%;
+        width: 84%;
+    }
+
+    .line1 {
+        font-size: 16px;
+    }
+
+    .line2 {
+        font-size: 13px;
+    }
+
+    .line4 {
+        font-size: 16px;
+    }
+
+    .reset button {
+        min-width: 110px;
+        padding: 10px 25px;
+        font-size: 14px;
     }
 }
